@@ -1,4 +1,4 @@
 Welcome to the PC_Recommend wiki!
 
 2022-11-28
-![2022-11-28_13-54](https://user-images.githubusercontent.com/5718192/204204035-48e217e1-6c41-44fc-99b3-feaaad15c033.png)
+![图片](https://user-images.githubusercontent.com/5718192/204204708-b6187395-4ad0-44ad-bc7a-287a1cdf8911.png)
